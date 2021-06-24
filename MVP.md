@@ -3,6 +3,8 @@
 - ZIO
 - ZIO HTTP
 - DB: ???
+- Front End: React or Scala JS / React?
+  - Other considerations: Vue.js and Svelte
 
 # MVP
 - A User should be able to sign up / in with their own account
