@@ -18,7 +18,6 @@
     - Images must be less than 5MB
   - A User must be authenticated in order to upload things to their gallery
 
-  
 - A User should be able to view a gallery of their stuff
   - A User must be authenticated in order to view their gallery
   - A User should be able to delete things from their gallery
